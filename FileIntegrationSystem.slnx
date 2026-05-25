@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DashboardApi/DashboardApi.csproj" />
+  <Project Path="IntegrationWorker/IntegrationWorker.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
